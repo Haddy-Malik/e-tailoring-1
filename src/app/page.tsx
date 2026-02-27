@@ -18,10 +18,10 @@ export default function Home() {
 
         <div className="container relative z-10">
           <div className="max-w-2xl">
-            <span className="text-primary font-bold tracking-[0.3em] uppercase text-sm mb-4 block">Conflict Test B</span>
+            <span className="text-primary font-bold tracking-[0.3em] uppercase text-sm mb-4 block">Crafting Excellence</span>
             <h1 className="text-6xl md:text-8xl font-bold leading-tight mb-8 serif italic">
-              B <br />
-              <span className="text-primary">Main</span>
+              Digital <br />
+              <span className="text-primary">Bespoke</span>
             </h1>
             <p className="text-xl text-text-muted mb-10 leading-relaxed font-light">
               Experience the pinnacle of bespoke tailoring. Our master tailors combine centuries-old traditions with modern aesthetics to create garments as unique as you.
